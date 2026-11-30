@@ -3,9 +3,9 @@
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/14533c16fc1440db3e01f655bd6a8970" target="_blank">🎮 Steam recent playtime</a>
 ```text
-🍳 PUBG: BATTLEGROUNDS              🕘 1 hrs 15 mins
-🎮 The Spell Brigade                🕘 11 hrs 38 mins
-🎮 Phantom Blade Zero               🕘 19 hrs 39 mins
+🍳 PUBG: BATTLEGROUNDS              🕘 1 hrs 16 mins
+🎮 The Spell Brigade                🕘 14 hrs 15 mins
+🎮 Phantom Blade Zero               🕘 14 hrs 55 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->

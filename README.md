@@ -5,7 +5,7 @@
 ```text
 🍳 PUBG: BATTLEGROUNDS              🕘 1 hrs 28 mins
 🎮 The Spell Brigade                🕘 10 hrs 21 mins
-🎮 Phantom Blade Zero               🕘 7 hrs 20 mins
+🎮 Phantom Blade Zero               🕘 5 hrs 39 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
